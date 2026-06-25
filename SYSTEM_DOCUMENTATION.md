@@ -39,7 +39,7 @@
 - **Restriction**: Cannot process payments, modify financial adjustments, or access system settings.
 
 ### 💰 Accountant (Finance)
-- **Billing & Folios**: Full control over guest folios, processing payments, and verifying transactions.
+- **Billing**: Full control over guest, processing payments, and verifying transactions.
 - **Reports**: Generate and download financial statements and revenue logs.
 - **Data Export**: Access to advanced data export for archival and reporting.
 - **Restriction**: Cannot edit guest personal details or modify reservation dates.
@@ -125,4 +125,3 @@
 
 ---
 
-*Last Updated: April 2026*

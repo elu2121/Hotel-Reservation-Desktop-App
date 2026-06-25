@@ -44,6 +44,7 @@ using (var scope = app.Services.CreateScope())
     try 
     {
         var db = scope.ServiceProvider.GetRequiredService<AppDbContext>();
+        db.Database.EnsureDeleted();
         db.Database.EnsureCreated();
         
         // Seed initial admin if not exists
